@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The AI Compass | Theme 07: Safe and Trusted AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-deep: #0a0e14;
+            --accent-cyan: #00f2ff;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --text-main: #e0e6ed;
+        }
+
+        html { scroll-behavior: smooth; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .bg-gradient {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 20% 30%, #1a2a6c 0%, transparent 40%),
+                        radial-gradient(circle at 80% 70%, #b21f1f 0%, transparent 40%);
+            z-index: -1;
+            filter: blur(80px);
+            opacity: 0.5;
+        }
+
+        header {
+            padding: 2rem;
+            text-align: center;
+            background: rgba(10, 14, 20, 0.8);
+            backdrop-filter: blur(10px);
+            position: sticky; top: 0; z-index: 100;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .hero {
+            padding: 100px 20px;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 { font-size: 3.5rem; margin-bottom: 1rem; color: #fff; }
+        .hero p { font-size: 1.2rem; color: var(--accent-cyan); text-transform: uppercase; letter-spacing: 2px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 40px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 2rem;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-cyan);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .card h3 { color: var(--accent-cyan); margin-bottom: 1rem; font-size: 1.5rem; }
+        .card-tag { font-size: 0.8rem; opacity: 0.6; display: block; margin-bottom: 0.5rem; }
+
+        /* About Section (Original Version) */
+        .about-section {
+            padding: 80px 5%;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-section h2 { font-size: 2.5rem; margin-bottom: 20px; color: #fff; }
+        .about-section p { font-size: 1.2rem; color: var(--text-main); line-height: 1.8; }
+
+        .contact-section {
+            padding: 60px 5% 100px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.4);
+            border-top: 1px solid var(--glass-border);
+        }
+
+        .contact-item {
+            display: inline-block;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            padding: 30px 60px;
+            border-radius: 15px;
+            text-decoration: none;
+            color: #fff;
+            transition: 0.3s ease;
+            font-weight: bold;
+        }
+
+        .contact-item:hover {
+            background: rgba(0, 242, 255, 0.1);
+            border-color: var(--accent-cyan);
+            transform: scale(1.05);
+        }
+
+        .footer-note {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(0,0,0,0.3);
+        }
+
+        .btn {
+            background: var(--accent-cyan);
+            color: #000;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-gradient"></div>
+
+    <header id="top">
+        <strong>THEME 07 • SAFE AND TRUSTED AI</strong>
+    </header>
+
+    <section class="hero">
+        <p>Strategic Framework for Theme 07</p>
+        <h1>Navigating the Frontier of Trusted Intelligence</h1>
+        <span>A blueprint for Human-in-the-Loop systems in 2026.</span>
+    </section>
+
+    <main class="grid">
+        <div class="card">
+            <span class="card-tag">PILLAR 01</span>
+            <h3>The Prompt</h3>
+            <p><strong>The Steering Wheel:</strong> Context Engineering is the primary driver of accuracy. High-quality inputs yield high-fidelity reasoning.</p>
+        </div>
+
+        <div class="card">
+            <span class="card-tag">PILLAR 02</span>
+            <h3>Probabilistic Prediction</h3>
+            <p><strong>The Engine:</strong> AI predicts the next token based on latent patterns. It is a creative engine, not a database of facts.</p>
+        </div>
+
+        <div class="card">
+            <span class="card-tag">PILLAR 03</span>
+            <h3>Hallucinations</h3>
+            <p><strong>The Glitch:</strong> Understanding "Factuality & Grounding." AI requires human verification for high-stakes decisions.</p>
+        </div>
+
+        <div class="card">
+            <span class="card-tag">PILLAR 04</span>
+            <h3>Context Window</h3>
+            <p><strong>Short-Term Memory:</strong> Managing the attention span of models to maintain coherence in long-form agentic workflows.</p>
+        </div>
+
+        <div class="card">
+            <span class="card-tag">PILLAR 05</span>
+            <h3>Training Data & Bias</h3>
+            <p><strong>The Worldview:</strong> Ensuring "Sovereign AI" by using localized, diverse data sets to build trust across demographics.</p>
+        </div>
+
+        <div class="card" style="border: 1px solid rgba(0, 242, 255, 0.3);">
+            <span class="card-tag">2026 OUTLOOK</span>
+            <h3>Agentic Evolution</h3>
+            <p>Moving from chatbots to autonomous agents that execute tasks across secure APIs while maintaining human oversight.</p>
+        </div>
+    </main>
+
+    <section class="about-section">
+        <h2>About Me</h2>
+        <p>
+            I am a specialist in AI Interaction and Ethics, focusing on the safe implementation of Large Language Models. I bridge the gap between complex technology and practical, trusted solutions for organizations and academic institutions.
+        </p>
+    </section>
+
+    <section class="footer-note">
+        <p>This framework aligns with the 2026 "Safe and Trusted AI" initiatives.</p>
+        <a href="#contact" class="btn">Contact for more insights</a>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-grid">
+            <a href="https://instagram.com/A.V.V.DHANAMJAYA" target="_blank" class="contact-item">
+                <div class="icon" style="font-size: 2rem; margin-bottom: 10px;">📸</div>
+                <h3>Connect on Instagram</h3>
+            </a>
+        </div>
+        <br><br>
+        <a href="#top" style="color: var(--accent-cyan); text-decoration: none; font-size: 0.9rem;">↑ Back to Top</a>
+    </section>
+
+</body>
+</html>
